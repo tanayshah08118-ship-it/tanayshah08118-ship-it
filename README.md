@@ -36,10 +36,10 @@ Here are some ideas to get you started:
 ## Case studies
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/ProjectUltron">ProjectUltron</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Python · 1 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/ProjectUltron">ProjectUltron</a></b></td><td>A selected project from this GitHub profile.<br/><sub>Python · 2 stars</sub></td></tr>
 <tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/tanayshah08118-ship-it">tanayshah08118-ship-it</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
 <tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/DevConnect">DevConnect</a></b></td><td>A selected project from this GitHub profile.<br/><sub>HTML · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/WDA-Project">WDA-Project</a></b></td><td>Web Development and Application project By IIIT Lucknow '30 students for Sem-1<br/><sub>open source · 0 stars</sub></td></tr>
+<tr><td width="32%"><b><a href="https://github.com/tanayshah08118-ship-it/NEST">NEST</a></b></td><td>NEST is a multi-role hostel operations web application built for IIIT Lucknow as a 1st-semester project<br/><sub>open source · 0 stars</sub></td></tr>
 </table>
 
 ## Creative toolkit
